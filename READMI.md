@@ -1,0 +1,1 @@
+este es mi proyecto git y estamos aprendiendo que git tiene una carpeta adentro 
